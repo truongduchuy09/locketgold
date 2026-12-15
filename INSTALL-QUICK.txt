@@ -1,0 +1,17 @@
+tdhlocket — CÀI NHANH 5 BƯỚC (Shadowrocket)
+============================================
+
+1. Up tdhlocket.sgmodule + folder scripts/ lên GitHub repo PUBLIC (up file, KHÔNG up zip).
+2. Lấy link raw:
+   https://raw.githubusercontent.com/<USER>/<REPO>/main/tdhlocket.sgmodule
+3. Shadowrocket → Mô-đun (Modules) → dấu + → dán link → Tải về → bật công tắc.
+4. Bật MITM + cài chứng chỉ CA (Cài đặt iOS → Cài đặt chung → Giới thiệu →
+   Cài đặt tin cậy chứng chỉ → bật cho Shadowrocket). Không làm bước này = vô dụng.
+5. Bật VPN → kill hẳn app Locket → mở lại → vào phần Gold.
+
+Tác dụng: mở toàn bộ feature, video 60s, caption riêng, giả lập Gold hạn 9999.
+
+Không ăn? → đăng xuất/đăng nhập lại Locket, xoá module crack cũ (nếu có),
+đảm bảo Shadowrocket đang Global.
+
+Chi tiết đầy đủ: README.md
